@@ -1,79 +1,187 @@
-# MUTELU: The Destiny Economy
+# MUTELU: The Destiny Economy — AI-Powered Thai Fortune Telling & Astrology Web App
 
-MUTELU: The Destiny Economy - Unlock Your Fate. Boost The Nation. A premium fortune-telling application that promotes Thai regional products and tourism through AI-powered predictions.
+[![Live Demo](https://img.shields.io/badge/🔮_Live_Demo-mutelu--destiny--economy.pages.dev-amber?style=for-the-badge&labelColor=0f172a)](https://mutelu-destiny-economy.pages.dev)
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-Deployed-F38020?logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<img width="580" height="559" alt="image" src="https://github.com/user-attachments/assets/773c18f5-8182-41f6-8979-22d7f24eb8df" />
+> **Unlock Your Fate. Boost The Nation.** — A premium Thai fortune-telling web application that blends authentic Thai astrology (ตักษา Takhsa, เลขศาสตร์ Numerology, ราศี Zodiac) with AI-powered predictions and promotes Thailand's regional OTOP products and tourism destinations through a gamified soft power engine.
 
-**Live Demo:** https://mutelu-destiny-economy.pages.dev
+<p align="center">
+  <img width="580" height="559" alt="MUTELU The Destiny Economy — Thai AI fortune telling app showing Takhsa radar chart, life graph numerology, zodiac archetype, and OTOP product recommendations" src="https://github.com/user-attachments/assets/773c18f5-8182-41f6-8979-22d7f24eb8df" />
+</p>
 
-## Features
+<p align="center">
+  <strong>🌐 Try it now:</strong> <a href="https://mutelu-destiny-economy.pages.dev">mutelu-destiny-economy.pages.dev</a>
+</p>
 
-- 🎭 **AI-Powered Fortunes** - Uses Cloudflare Workers AI (Llama 3.2) for personalized predictions
-- 🕸️ **Thai Astrology (Takhsa)** - Dynamic 8-Directions destiny calculation with Radar Chart visualization
-- 📈 **Life Graph & Numerology** - Authentic Thai astrology calculation methods with visual charts
-- ⚡ **Daily Destiny** - Real-time daily luck calculation based on birth day relationship
-- 🛍️ **Soft Power Engine** - Intelligent OTOP product recommendations mapped to your element
-- 🌍 **Multi-Language Support** - Thai, English, German with elegant dropdown selector
-- 🇹🇭 **Thai Soft Power** - Promotes regional products and tourism destinations
-- 📱 **Mobile-First Design** - Beautiful responsive UI with Tailwind CSS
-- 🎨 **Premium UI** - Amber/gold theme with dynamic color backgrounds based on birth day
-- 🚀 **Auto-Deploy** - Connected to GitHub for automatic deployments
+---
 
-## Tech Stack
+## 📑 Table of Contents
 
-| Component | Technology |
-|-----------|------------|
-| **Frontend** | React 18 + Vite + TypeScript + Tailwind CSS |
-| **Backend** | Cloudflare Pages Functions |
-| **AI** | Cloudflare Workers AI (Llama 3.2) |
-| **Database** | Cloudflare D1 (SQLite) - optional |
-| **i18n** | react-i18next |
-| **Icons** | Lucide React |
-| **Hosting** | Cloudflare Pages (Free Tier) |
+- [Features](#-features)
+- [How It Works](#-how-it-works)
+- [Architecture](#-architecture)
+- [Tech Stack](#️-tech-stack)
+- [Quick Start](#-quick-start)
+- [Deployment](#-deployment)
+- [Project Structure](#-project-structure)
+- [Available Scripts](#-available-scripts)
+- [Languages Supported](#-languages-supported)
+- [Security](#-security)
+- [Roadmap](#-roadmap)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Acknowledgments](#-acknowledgments)
 
-## Quick Start
+---
+
+## ✨ Features
+
+### 🔮 Thai Astrology & Fortune Telling (โหราศาสตร์ไทย)
+
+- **Takhsa (ตักษา) 8-Directions Destiny** — Authentic Thai astrological calculation with interactive Radar Chart visualization of your destiny across 8 cosmic directions (ศรี, เดช, อุตสาหะ, มนตรี, กาลกิณี, บริวาร, อายุ, เกณฑ์)
+- **Life Graph & Numerology (เลขศาสตร์)** — Thai-style 12-base life trajectory calculation showing your fortune cycles from birth through life stages
+- **Zodiac & Animal Year (ปีนักษัตร)** — Western zodiac sign and Chinese-Thai animal year determination from your birth date
+- **Daily Destiny Reading (ดวงวันนี้)** — Real-time daily luck score calculated from the relationship between your birth day and the current day
+- **7 Birth Day Archetypes (7 วัน 7 ตำนาน)** — Unique personality profiles based on day of birth, each linked to Thai planetary deities:
+
+| Day | Archetype | Planet | Element |
+|-----|-----------|--------|---------|
+| Sunday | 🔥 พญาครุฑ หยุดโลก | ☀️ พระอาทิตย์ | ไฟ (Fire) |
+| Monday | 💃 นางกวัก 5G | 🌙 พระจันทร์ | ดิน (Earth) |
+| Tuesday | ⚔️ หนุมาน คลุกฝุ่น | 🗡️ พระอังคาร | ลม (Wind) |
+| Wednesday | 📜 สุนทรภู่ กูรู | 🐘 พระพุธ | น้ำ (Water) |
+| Thursday | 🧘 ฤษี ไอที | 🧘 พระพฤหัสบดี | ดิน (Earth) |
+| Friday | 🪽 กินรี ขี้เล่น | 🎨 พระศุกร์ | น้ำ (Water) |
+| Saturday | 🐉 พญานาค พ่นไฟ | 🐅 พระเสาร์ | ไฟ (Fire) |
+
+### 🤖 AI-Powered Predictions
+
+- **Cloudflare Workers AI (Llama 3.2)** — Personalized fortune readings generated by large language models running on the edge
+- **Topic-Based Fortunes** — Choose from Love ❤️, Career 💼, Power ⚡, or Health 🏥 for targeted predictions
+- **Contextual Quests & Missions** — Actionable fortune quests tied to real Thai provinces and local products
+
+### 🇹🇭 Thai Soft Power Engine (ซอฟต์พาวเวอร์ไทย)
+
+- **OTOP Product Recommendations** — Intelligent mapping of Thailand's One Tambon One Product (OTOP) items to your zodiac element — from Chiang Rai oolong tea to Nakhon Si Thammarat goldwork
+- **Tourism Destination Suggestions** — Province-specific travel recommendations connected to your fortune reading across all 4 regions of Thailand
+- **Cultural Heritage Promotion** — Celebrates Thai traditions, deities, and astrological knowledge as a digital soft power initiative
+
+### 🌍 Multi-Language & Premium UX
+
+- **3 Languages** — Thai 🇹🇭, English 🇬🇧, German 🇩🇪 with seamless dropdown switching via `react-i18next`
+- **Mobile-First Responsive Design** — Beautiful dark-mode UI optimized for all screen sizes
+- **Premium Amber/Gold Theme** — Dynamic gradient backgrounds that shift based on your birth-day archetype color
+- **Smooth Micro-Animations** — Shimmer effects, fade-ins, zoom transitions, and animated loading states with cultural Thai quotes
+
+---
+
+## 🎯 How It Works
+
+```
+┌─────────────┐     ┌──────────────┐     ┌─────────────────┐     ┌────────────────┐
+│  1. ENTER   │────▶│ 2. CALCULATE │────▶│  3. AI PREDICT  │────▶│   4. DISCOVER  │
+│  Birth Date │     │  Thai Astro  │     │  Llama 3.2 LLM  │     │  OTOP & Travel │
+│  + Topic    │     │  Takhsa,     │     │  Personalized   │     │  Soft Power    │
+│             │     │  Zodiac,     │     │  Fortune        │     │  Products &    │
+│             │     │  Numerology  │     │  Reading        │     │  Destinations  │
+└─────────────┘     └──────────────┘     └─────────────────┘     └────────────────┘
+```
+
+1. **Enter** your name, birth date, and fortune topic (Love / Career / Power / Health)
+2. **Calculate** your Takhsa 8-direction chart, zodiac sign, animal year, life graph, and daily fortune — all using authentic Thai astrology methods
+3. **AI generates** a personalized fortune reading based on your astrological profile
+4. **Discover** OTOP products and travel destinations mapped to your elemental archetype — boosting Thailand's economy through destiny
+
+---
+
+## 🏗 Architecture
+
+```mermaid
+graph TB
+    subgraph Client ["🖥️ Client (React SPA)"]
+        UI["App.tsx — Game Flow Engine"]
+        CALC["Thai Astrology Calculators"]
+        I18N["react-i18next (TH/EN/DE)"]
+        CHART["RadarChart + LifeGraphChart"]
+    end
+
+    subgraph Edge ["☁️ Cloudflare Edge"]
+        CF["Pages Functions (API)"]
+        AI["Workers AI — Llama 3.2"]
+        D1["D1 SQLite (optional)"]
+    end
+
+    UI --> CALC
+    UI --> I18N
+    UI --> CHART
+    UI -->|"POST /api/fortune"| CF
+    CF --> AI
+    CF -.-> D1
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Purpose |
+|-------|-----------|---------|
+| **Frontend** | React 18 + TypeScript + Vite 5 | Single-page application framework |
+| **Styling** | Tailwind CSS 3 + Plus Jakarta Sans | Utility-first responsive design with premium typography |
+| **Backend API** | Cloudflare Pages Functions | Serverless edge compute |
+| **AI Engine** | Cloudflare Workers AI (Llama 3.2) | Natural language fortune generation |
+| **Database** | Cloudflare D1 (SQLite) | Analytics storage (optional) |
+| **Internationalization** | react-i18next + i18next | Multi-language support with browser detection |
+| **Icons** | Lucide React | Lightweight SVG icon library |
+| **Hosting** | Cloudflare Pages (Free Tier) | Global CDN deployment with auto-deploy |
+
+---
+
+## 🚀 Quick Start
 
 ### Prerequisites
 
-- Node.js 18+
-- Cloudflare account (free tier works)
+- [Node.js](https://nodejs.org) 18+
+- [Cloudflare account](https://dash.cloudflare.com/sign-up) (free tier works)
 
 ### Installation
 
-1. Clone the repository:
 ```bash
+# Clone the repository
 git clone https://github.com/bejranonda/mutelu-destiny-economy.git
 cd mutelu-destiny-economy
-```
 
-2. Install dependencies:
-```bash
+# Install dependencies
 npm install
-```
 
-3. Set up environment variables:
-```bash
+# Set up environment variables
 cp .env.example .env
 # Edit .env with your tokens (optional for local development)
-```
 
-4. Start development server:
-```bash
+# Start development server
 npm run dev
 ```
 
-5. Open http://localhost:3000
+Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-## Deployment
+---
+
+## 📦 Deployment
 
 ### Auto-Deploy (Recommended)
 
-The project is connected to GitHub and auto-deploys to Cloudflare Pages:
+The project auto-deploys to Cloudflare Pages on every push:
 
-- **Trigger**: Every push to `master` branch
-- **Build Command**: `npm install && npm run build`
-- **Output Directory**: `dist`
-- **Live URL**: https://mutelu-destiny-economy.pages.dev
+| Setting | Value |
+|---------|-------|
+| **Trigger** | Push to `master` branch |
+| **Build Command** | `npm install && npm run build` |
+| **Output Directory** | `dist` |
+| **Live URL** | [mutelu-destiny-economy.pages.dev](https://mutelu-destiny-economy.pages.dev) |
 
 ### Manual Deployment
 
@@ -82,66 +190,93 @@ npm run build
 npx wrangler pages deploy dist
 ```
 
-## Project Structure
+---
+
+## 📁 Project Structure
 
 ```
 mutelu-destiny-economy/
 ├── src/
-│   ├── components/      # Reusable UI components (RadarChart)
+│   ├── components/          # Reusable UI (RadarChart, LifeGraphChart)
 │   ├── data/
-│   │   ├── archetypes.ts    # 7 day-based personality types (Enhanced with Planets/Deities)
-│   │   ├── takhsa.ts        # Takhsa 8-Directions calculation logic
-│   │   ├── zodiac.ts        # Zodiac and Animal Year calculation
-│   │   ├── lifeGraph.ts     # Life Graph 12-base calculation logic
-│   │   ├── quests.ts        # Fortune quests by topic
-│   │   └── quotes.ts        # Loading screen quotes
+│   │   ├── archetypes.ts    # 7 birth-day personality types with planets & deities
+│   │   ├── takhsa.ts        # Takhsa 8-Directions calculation engine
+│   │   ├── zodiac.ts        # Zodiac sign & Animal Year calculator
+│   │   ├── lifeGraph.ts     # Life Graph 12-base numerology logic
+│   │   ├── dailyFortune.ts  # Daily luck score calculation
+│   │   ├── softPower.ts     # OTOP product & tourism recommendation engine
+│   │   ├── quests.ts        # Fortune quests by topic (love, work, power, health)
+│   │   └── quotes.ts        # Loading screen quotes (TH/EN/DE)
 │   ├── i18n/
 │   │   ├── index.ts         # i18n configuration
 │   │   └── locales/
-│   │       ├── th.json      # Thai translations (with Astrology keys)
-│   │       ├── en.json      # English translations (with Astrology keys)
-│   │       └── de.json      # German translations (with Astrology keys)
-│   ├── App.tsx              # Main React component
+│   │       ├── th.json      # Thai translations
+│   │       ├── en.json      # English translations
+│   │       └── de.json      # German translations
+│   ├── App.tsx              # Main React component (game flow engine)
 │   ├── main.tsx             # Entry point
-│   └── index.css            # Tailwind CSS
+│   └── index.css            # Tailwind CSS base styles
 ├── functions/
 │   └── api/
-│       └── fortune.ts       # Workers AI API endpoint
-├── research/
-│   ├── thai-fortune-telling.md       # Traditional methods overview
-│   ├── thai-astrology-systems.md     # Core systems & calculations
-│   ├── fortune-telling-ux-patterns.md # UX & Gamification analysis
-│   ├── astrology-integration-plan.md # 3-Phase integration strategy
-│   ├── soft-power-products.md        # Product mapping
-│   └── regional-tourism.md           # Destination mapping
-├── wrangler.toml            # Cloudflare configuration
-├── .env.example             # Environment template
+│       └── fortune.ts       # Cloudflare Workers AI API endpoint
+├── research/                # Thai astrology research & integration plans
+│   ├── thai-astrology-systems.md
+│   ├── thai-fortune-telling.md
+│   ├── fortune-telling-ux-patterns.md
+│   ├── astrology-integration-plan.md
+│   ├── soft-power-products.md
+│   └── regional-tourism.md
+├── wrangler.toml            # Cloudflare Pages configuration
+├── .env.example             # Environment variable template
 └── package.json
 ```
 
-## Scripts
+---
+
+## 📜 Available Scripts
 
 | Command | Description |
 |---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm run preview` | Preview production build |
+| `npm run dev` | Start Vite development server with HMR |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview the production build locally |
+| `npm run deploy` | Deploy to Cloudflare Pages via Wrangler |
 
-## Languages Supported
+---
+
+## 🌐 Languages Supported
 
 | Language | Code | Status |
 |----------|------|--------|
 | ไทย (Thai) | `th` | ✅ Complete |
 | English | `en` | ✅ Complete |
-| Deutsch | `de` | ✅ Complete |
+| Deutsch (German) | `de` | ✅ Complete |
 
-## Security
+---
 
-- ⚠️ **Never commit `.env` or any files containing tokens**
+## 🔒 Security
+
+- ⚠️ **Never commit `.env` or files containing API tokens**
 - The `.gitignore` is configured to exclude all sensitive files
 - API tokens should have minimum required permissions
+- All AI inference runs on Cloudflare's edge network — no data leaves their infrastructure
 
-## Contributing
+---
+
+## 🗺️ Roadmap
+
+- [ ] Additional astrology systems (ยามสามตา, เลขเด็ด)
+- [ ] Share fortune as image to social media
+- [ ] User fortune history with D1 database
+- [ ] More languages (Japanese, Chinese, Korean)
+- [ ] PWA support for offline access
+- [ ] Voice-narrated fortune readings
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Whether it's new astrology calculations, translations, or UI improvements:
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
@@ -149,16 +284,33 @@ mutelu-destiny-economy/
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## License
+---
 
-MIT License - See LICENSE file for details
+## 📄 License
 
-## Acknowledgments
-
-- Thai cultural heritage and soft power initiatives
-- Cloudflare for the amazing free tier
-- All the regional products and destinations mentioned
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-*"Powered by Thai Soft Power"* 🇹🇭
+## 🙏 Acknowledgments
+
+- Thai cultural heritage and soft power initiatives
+- Cloudflare for the generous free-tier platform
+- Traditional Thai astrology systems (ตักษา, โหราศาสตร์ไทย, เลขศาสตร์ไทย)
+- Thailand's OTOP program and regional tourism destinations
+
+---
+
+<p align="center">
+  <em>"Powered by Thai Soft Power"</em> 🇹🇭
+  <br/>
+  <sub>Made with ❤️ for Thailand's destiny economy</sub>
+</p>
+
+<!-- SEO Keywords:
+thai fortune telling app, thai astrology app, takhsa calculator, ตักษา, โหราศาสตร์ไทย,
+ดูดวง, ดวงวันนี้, เลขศาสตร์, thai horoscope, thai zodiac, thai numerology,
+cloudflare workers ai, react typescript vite, thai soft power, OTOP products,
+thai cultural app, ai fortune telling, llama ai, serverless astrology app,
+mutelu, destiny economy, thai tourism app, ดวงชะตา, วันเกิด 7 วัน
+-->
