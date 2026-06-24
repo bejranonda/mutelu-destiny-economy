@@ -2,6 +2,8 @@
 
 MUTELU: The Destiny Economy - Unlock Your Fate. Boost The Nation. A premium fortune-telling application that promotes Thai regional products and tourism through AI-powered predictions.
 
+<img width="580" height="559" alt="image" src="https://github.com/user-attachments/assets/773c18f5-8182-41f6-8979-22d7f24eb8df" />
+
 **Live Demo:** https://mutelu-destiny-economy.pages.dev
 
 ## Features
